@@ -1,0 +1,9 @@
+{
+  "name": "christmas-login",
+  "version": "1.0.0",
+  "description": "Login with email OTP and a Christmas graffiti welcome page",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

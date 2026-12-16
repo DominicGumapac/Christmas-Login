@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: christmas-login
+    runtime: node
+    plan: free
+    buildCommand: echo "nothing to build"
+    startCommand: node server.js
+    envVars:
+      - { key: HOST, value: 0.0.0.0 }
+      - { key: COOKIE_SECURE, value: "1" }
+      - { key: TRUST_PROXY, value: "1" }

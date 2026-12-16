@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rock+Salt&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/secure/welcome.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="stars" aria-hidden="true"></div>
+<div class="hills" aria-hidden="true"></div>
+
+<!-- Christmas trees -->
+<svg class="tree left" viewBox="0 0 120 170" aria-hidden="true">
+  <polygon points="60,6 100,62 20,62" fill="#157a45"/><polygon points="60,34 108,100 12,100" fill="#1b9a57"/>
+  <polygon points="60,68 116,146 4,146" fill="#157a45"/><rect x="52" y="146" width="16" height="22" fill="#6b3f1d"/>
+  <polygon points="60,0 63,8 72,8 65,13 68,22 60,16 52,22 55,13 48,8 57,8" fill="#ffd166"/>
+  <g class="bulbs"><circle cx="48" cy="48" r="4" fill="#ff3b3b"/><circle cx="72" cy="52" r="4" fill="#ffd166"/><circle cx="40" cy="84" r="4" fill="#4cc9f0"/><circle cx="78" cy="88" r="4" fill="#ff3b3b"/><circle cx="60" cy="72" r="4" fill="#f72585"/><circle cx="28" cy="126" r="4" fill="#ffd166"/><circle cx="62" cy="120" r="4" fill="#4cc9f0"/><circle cx="94" cy="128" r="4" fill="#ff3b3b"/></g>
+</svg>
+<svg class="tree right" viewBox="0 0 120 170" aria-hidden="true">
+  <polygon points="60,6 100,62 20,62" fill="#157a45"/><polygon points="60,34 108,100 12,100" fill="#1b9a57"/>
+  <polygon points="60,68 116,146 4,146" fill="#157a45"/><rect x="52" y="146" width="16" height="22" fill="#6b3f1d"/>
+  <polygon points="60,0 63,8 72,8 65,13 68,22 60,16 52,22 55,13 48,8 57,8" fill="#ffd166"/>
+  <g class="bulbs"><circle cx="50" cy="46" r="4" fill="#4cc9f0"/><circle cx="70" cy="54" r="4" fill="#ff3b3b"/><circle cx="38" cy="86" r="4" fill="#ffd166"/><circle cx="80" cy="84" r="4" fill="#f72585"/><circle cx="58" cy="74" r="4" fill="#ff3b3b"/><circle cx="30" cy="124" r="4" fill="#4cc9f0"/><circle cx="60" cy="122" r="4" fill="#ffd166"/><circle cx="92" cy="130" r="4" fill="#f72585"/></g>
+</svg>
+
+<div class="lights" aria-hidden="true"></div>
+
+<main class="stage">
+  <div class="wall">
+    <h1 class="graffiti" id="g1" aria-label="Merry Christmas">Merry Christmas</h1>
+    <p class="and" aria-hidden="true">&amp;</p>
+    <h2 class="graffiti second" id="g2" aria-label="a Happy New Year!">a Happy New Year!</h2>
+    <span class="tag" aria-hidden="true">ITCC22.1A ✌</span>
+  </div>
+</main>
+
+<!-- tiny corner controls (music starts automatically) -->
+<div class="corner">
+  <button id="muteBtn" class="pbtn" aria-label="Mute music" title="Mute / unmute">&#128266;</button>
+  <button id="logoutBtn" class="pbtn out" title="Sign out">Sign out</button>
+</div>
+<div id="tapHint" class="taphint" hidden>🎵 Tap anywhere to start the Christmas music</div>
+
+<script src="/secure/welcome.js"></script>
+</body>
+</html>
